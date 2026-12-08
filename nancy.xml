@@ -5,6 +5,13 @@
 <description>Daily Nancy strip links (unofficial feed)</description>
 <language>en</language>
 <item>
+<title>Nancy - 2026-12-08</title>
+<link>https://www.gocomics.com/nancy/2026/12/08</link>
+<guid isPermaLink="true">https://www.gocomics.com/nancy/2026/12/08</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 -0500</pubDate>
+<description>Nancy strip for 2026-12-08</description>
+</item>
+<item>
 <title>Nancy - 2026-12-07</title>
 <link>https://www.gocomics.com/nancy/2026/12/07</link>
 <guid isPermaLink="true">https://www.gocomics.com/nancy/2026/12/07</guid>
@@ -66,12 +73,5 @@
 <guid isPermaLink="true">https://www.gocomics.com/nancy/2026/11/29</guid>
 <pubDate>Sun, 29 Nov 2026 00:00:00 -0500</pubDate>
 <description>Nancy strip for 2026-11-29</description>
-</item>
-<item>
-<title>Nancy - 2026-11-28</title>
-<link>https://www.gocomics.com/nancy/2026/11/28</link>
-<guid isPermaLink="true">https://www.gocomics.com/nancy/2026/11/28</guid>
-<pubDate>Sat, 28 Nov 2026 00:00:00 -0500</pubDate>
-<description>Nancy strip for 2026-11-28</description>
 </item>
 </channel></rss>
